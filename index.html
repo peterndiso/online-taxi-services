@@ -45,7 +45,7 @@
     <div class="contact">
         <h2>Contact Us</h2>
         <p><strong>Phone:</strong> <a href="tel:+254722608782">0722 608 782</a></p>
-        <p><strong>Email:</strong> <a href="mailto:petersondistributors@gmail.com">petersondistributors@gmail.com</a></p>
+         </p><form action="https://formsubmit.co/petersondistributors@gmail.com" method="POST"><p>
         <p><strong>Service Area:</strong> Nairobi & Surrounding Areas</p>
         <p><strong>Payments:</strong> Cash & M-Pesa Accepted</p>
     </div>
@@ -53,22 +53,19 @@
     <div class="booking-form">
         <h2>Book a Ride</h2>
         <form>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required />
+           <form action="https://formsubmit.co/petersondistributors@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="text" name="pickup" placeholder="Pickup Location" required>
+      <input type="date" name="pickup_date" placeholder="Pickup Date" required>
+      <input type="time" name="pickup_time" placeholder="Pickup Time" required>
+      <input type="text" name="destination" placeholder="Destination" required>
 
-            <label for="pickup">Pickup Location</label>
-            <input type="text" id="pickup" name="pickup" required />
-
-            <label for="dropoff">Dropoff Location</label>
-            <input type="text" id="dropoff" name="dropoff" required />
-
-            <label for="time">Pickup Time</label>
-            <input type="text" id="time" name="time" placeholder="e.g. 10:00 AM" required />
-
-            <label for="phone">Your Phone Number</label>
-            <input type="tel" id="phone" name="phone" required />
-
-            <button type="submit">Submit</button>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Taxi Booking!">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_autoresponse" value="Thank you for booking. We’ll contact you shortly.">
+            <button type="submit">Book Now</button>
         </form>
     </div>
 </section>
